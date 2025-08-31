@@ -1,0 +1,14 @@
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\bin\Debug\net9.0\ConsoleApp.exe
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\bin\Debug\net9.0\ConsoleApp.deps.json
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\bin\Debug\net9.0\ConsoleApp.runtimeconfig.json
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\bin\Debug\net9.0\ConsoleApp.dll
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\bin\Debug\net9.0\ConsoleApp.pdb
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.AssemblyInfoInputs.cache
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.AssemblyInfo.cs
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.csproj.CoreCompileInputs.cache
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.dll
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\refint\ConsoleApp.dll
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.pdb
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ConsoleApp.genruntimeconfig.cache
+D:\Route\backend\C#\Quiz in [ LINQ ]\ConsoleApp\obj\Debug\net9.0\ref\ConsoleApp.dll
